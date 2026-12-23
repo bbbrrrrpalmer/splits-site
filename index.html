@@ -2,93 +2,192 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Splits: One leaderboard for every wearable</title>
-  <meta name="description" content="Friends on Apple Watch, WHOOP and Oura compete every morning on sleep and recovery, scored against their own normal so it's fair.">
-  <meta name="theme-color" content="#0C0F0D">
-  <meta property="og:title" content="Splits: One leaderboard for every wearable">
-  <meta property="og:description" content="Friends on Apple Watch, WHOOP and Oura compete every morning on sleep and recovery, scored against their own normal so it's fair.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Splits: one recovery leaderboard for every wearable</title>
+  <meta name="description" content="Friends on Apple Watch, Oura, WHOOP and Garmin compete every morning on sleep and recovery, each scored against their own normal so it's fair.">
+  <link rel="canonical" href="https://joinsplits.app/">
+  <meta name="theme-color" content="#F5F3EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Splits: who recovered best?">
+  <meta property="og:description" content="One morning leaderboard for your friends and team, whatever wearable they use.">
   <meta property="og:url" content="https://joinsplits.app/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://joinsplits.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="32" height="32">Splits</a>
+      <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="30" height="30">Splits</a>
       <nav class="nav" aria-label="Main">
-        <a href="#how">How it works</a>
-        <a href="#devices">Devices</a>
-        <a href="/support/">Support</a>
+        <a class="hide-sm" href="#how">How it works</a>
+        <a class="hide-sm" href="#devices">Devices</a>
+        <a class="hide-sm" href="#faq">FAQ</a>
+        <a class="btn small" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
+  <main id="main">
+    <div class="hero">
       <div class="wrap">
-        <img class="hero-mark" src="/assets/logo.svg" alt="Splits logo" width="88" height="88">
-        <h1>One leaderboard for <span class="accent">every wearable.</span></h1>
-        <p>Friends on Apple Watch, WHOOP and Oura compete every morning on sleep and recovery, scored against their own normal so it's fair.</p>
-        <a class="button" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
-      </div>
-    </section>
+        <div>
+          <h1>Who recovered best?</h1>
+          <p class="lede">One morning leaderboard for your friends and team. Sleep, HRV and resting heart rate, each scored against your own normal, so every watch and ring competes fairly.</p>
+          <div class="ctas">
+            <a class="btn" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+          <p class="fine">Free during the beta. iPhone only for now.</p>
+        </div>
 
-    <section class="section" id="how">
+        <div class="phone" role="img" aria-label="The Splits home screen: your Split is plus 12 percent, 2nd of 5 in your group. Maya leads at plus 18 percent.">
+          <div class="screen" aria-hidden="true">
+            <div class="date">Wednesday, December 23</div>
+            <div class="group">Iron Circle</div>
+            <div class="hero-row">
+              <div>
+                <div class="label">Your Split this morning</div>
+                <div class="big">+12%</div>
+                <div class="cap">above your normal</div>
+              </div>
+              <div>
+                <div class="rank">2nd</div>
+                <div class="of">of 5</div>
+              </div>
+            </div>
+            <div class="rows">
+              <div class="row"><span class="medal m1">1<svg class="crown" viewBox="0 0 20 14"><path d="M1 13h18L17 3l-4.5 4L10 1 7.5 7 3 3z" fill="#8A6A2C"/></svg></span><span class="who"><b>Maya</b><span>Oura</span></span><span class="val up">+18%</span></div>
+              <div class="row you"><span class="medal m2">2</span><span class="who"><b>You</b><span>Apple Watch</span></span><span class="val up">+12%</span></div>
+              <div class="row"><span class="medal m3">3</span><span class="who"><b>Deshawn</b><span>WHOOP</span></span><span class="val up">+4%</span></div>
+              <div class="row"><span class="medal m4">4</span><span class="who"><b>Priya</b><span>Garmin</span></span><span class="val down">&minus;1%</span></div>
+              <div class="row"><span class="medal m4">5</span><span class="who"><b>Sam</b><span>Apple Watch</span></span><span class="val down">&minus;9%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="how">
       <div class="wrap">
-        <p class="eyebrow">How it works</p>
         <h2>Wake up. Check the board.</h2>
-        <div class="grid">
-          <div class="card">
-            <div class="step">1</div>
-            <h3>Connect</h3>
-            <p>Link the wearable you already wear: Apple Watch, WHOOP or Oura. Takes about a minute.</p>
+        <p class="sub">No logging, no workouts to record. Wear what you already wear and sleep.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="n">1</div>
+            <h3>Connect your wearable</h3>
+            <p>Sign in with Apple, then link Apple Health or your Oura account. It takes about a minute.</p>
           </div>
-          <div class="card">
-            <div class="step">2</div>
-            <h3>Score</h3>
-            <p>Every morning, Splits scores your sleep and recovery against your own baseline, so a great night for you counts the same as a great night for anyone else.</p>
+          <div class="step">
+            <div class="n">2</div>
+            <h3>Join a group</h3>
+            <p>Invite friends, teammates, roommates or family. Groups are invite-only.</p>
           </div>
-          <div class="card">
-            <div class="step">3</div>
-            <h3>Compete</h3>
-            <p>Join invite-only groups with friends, teammates or classmates and see who's on top of the daily leaderboard.</p>
+          <div class="step">
+            <div class="n">3</div>
+            <h3>See the morning board</h3>
+            <p>Every morning, everyone's recovery is ranked as a percent above or below their own normal.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="devices">
+    <section id="fair">
+      <div class="wrap fair">
+        <div>
+          <h2>Fair across every device.</h2>
+          <p class="sub">A ring and a watch measure differently, and everyone's body is different. So Splits never compares your raw numbers to anyone else's. It compares you to you.</p>
+          <ul>
+            <li><b>Your normal is your last 30 days.</b> HRV uses the median; sleep and resting heart rate use the average.</li>
+            <li><b>Each stat becomes a percent.</b> Lower resting heart rate counts as better. Each is capped at 25% either way, so one wild night can't run away with it.</li>
+            <li><b>Your Split is the average.</b> It needs at least two of the three stats that morning.</li>
+          </ul>
+        </div>
+        <div class="fair-card" aria-label="Example: sleep plus 19 percent, HRV plus 24 percent, resting heart rate plus 11 percent, Split plus 18 percent">
+          <div class="metric">
+            <div class="top"><span>Sleep</span><span class="up num">+19%</span></div>
+            <div class="bar"><i style="left:50%;width:38%"></i></div>
+            <div class="bottom"><span>Last night 8h 27m</span><span>Normal 7h 06m</span></div>
+          </div>
+          <div class="metric">
+            <div class="top"><span>HRV</span><span class="up num">+24%</span></div>
+            <div class="bar"><i style="left:50%;width:48%"></i></div>
+            <div class="bottom"><span>Today 62 ms</span><span>Normal 50 ms</span></div>
+          </div>
+          <div class="metric">
+            <div class="top"><span>Resting heart rate</span><span class="up num">+11%</span></div>
+            <div class="bar"><i style="left:50%;width:22%"></i></div>
+            <div class="bottom"><span>Today 48 bpm</span><span>Normal 54 bpm</span></div>
+          </div>
+          <div class="fair-total">
+            <span>Split</span>
+            <span class="serif num">+18%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="devices">
       <div class="wrap">
-        <p class="eyebrow">Supported devices</p>
-        <h2>Whatever's on your wrist (or finger).</h2>
+        <h2>Whatever's on your wrist, or your finger.</h2>
+        <p class="sub">Everyone in a group can use a different device. They all land on the same board.</p>
         <div class="devices">
           <div class="device">
-            <strong>Apple Watch</strong>
-            <span>via Apple Health</span>
+            <h3>Apple Watch</h3>
+            <p>Through Apple Health on your iPhone.</p>
+            <span class="status live">Available</span>
           </div>
           <div class="device">
-            <strong>WHOOP</strong>
-            <span>Any WHOOP strap</span>
+            <h3>Oura</h3>
+            <p>Any Oura Ring, through your Oura account.</p>
+            <span class="status live">Available</span>
           </div>
           <div class="device">
-            <strong>Oura</strong>
-            <span>Oura Ring</span>
+            <h3>WHOOP</h3>
+            <p>Direct connection to your WHOOP account.</p>
+            <span class="status soon">Coming soon</span>
+          </div>
+          <div class="device">
+            <h3>Garmin</h3>
+            <p>Direct connection is on the way. Garmin sleep synced to Apple Health already counts.</p>
+            <span class="status soon">Coming soon</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section cta">
+    <section id="faq">
+      <div class="wrap faq">
+        <h2>Questions</h2>
+        <details>
+          <summary>Who can see my data?</summary>
+          <p>Only the people in groups you join, and only your recovery scores and the stats behind them. Your contacts are never uploaded. You can delete your account and data at any time.</p>
+        </details>
+        <details>
+          <summary>Does it cost anything?</summary>
+          <p>No. Splits is free during the beta.</p>
+        </details>
+        <details>
+          <summary>Is there an Android version?</summary>
+          <p>Not yet. Splits is iPhone only for now.</p>
+        </details>
+        <details>
+          <summary>How do I get in?</summary>
+          <p>Email <a href="mailto:hello@joinsplits.app?subject=Splits%20beta">hello@joinsplits.app</a> and we'll send you a TestFlight invite.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-band">
       <div class="wrap">
-        <h2>Get in early.</h2>
+        <h2>Get on the board.</h2>
         <p>Splits is in beta. Email us and we'll send you an invite.</p>
-        <a class="button" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
+        <a class="btn" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
       </div>
     </section>
   </main>
