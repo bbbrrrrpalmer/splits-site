@@ -17,6 +17,7 @@
   <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -34,6 +35,25 @@
   </header>
 
   <main id="main">
+    <section class="night" aria-hidden="true">
+      <div class="night-stage">
+        <div class="night-sky"></div>
+        <div class="night-dawn"></div>
+        <div class="stars"><i style="left:12%;top:18%"></i><i style="left:78%;top:12%;animation-delay:.8s"></i><i style="left:64%;top:30%;animation-delay:1.6s"></i><i style="left:24%;top:38%;animation-delay:.4s"></i><i style="left:46%;top:9%;animation-delay:2.1s"></i><i style="left:88%;top:42%;animation-delay:1.2s"></i><i style="left:6%;top:52%;animation-delay:2.6s"></i></div>
+        <div class="night-content">
+          <div class="night-clock serif" data-clock>11:42</div>
+          <div class="night-line" data-line>Your team is asleep.</div>
+          <div class="friends">
+            <span><b>M<i></i></b>Maya<small>Oura</small></span>
+            <span><b>D<i></i></b>Deshawn<small>WHOOP</small></span>
+            <span><b>P<i></i></b>Priya<small>Garmin</small></span>
+            <span class="me"><b>B<i></i></b>You<small>Apple Watch</small></span>
+          </div>
+        </div>
+        <div class="night-hint">Scroll to wake up<svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+      </div>
+    </section>
+
     <div class="hero">
       <div class="wrap">
         <div>
@@ -49,25 +69,25 @@
         <div class="phone" role="img" aria-label="The Splits home screen: your Split is plus 12 percent, 2nd of 5 in your group. Maya leads at plus 18 percent.">
           <div class="screen" aria-hidden="true">
             <div class="statusbar"><span>7:04</span><span class="sb-icons"><i></i><i></i><i></i></span></div>
-            <div class="date">Wednesday, December 23</div>
+            <div class="date" data-date>Wednesday, December 23</div>
             <div class="group">Iron Circle</div>
             <div class="hero-row">
               <div>
                 <div class="label">Your Split this morning</div>
-                <div class="big">+12%</div>
-                <div class="cap">above your normal</div>
+                <div class="big" data-me>+12%</div>
+                <div class="cap" data-cap>above your normal</div>
               </div>
               <div>
-                <div class="rank">2nd</div>
+                <div class="rank" data-rank>2nd</div>
                 <div class="of">of 5</div>
               </div>
             </div>
             <div class="rows" data-shuffle>
-              <div class="row" data-final="0" data-start="3"><span class="medal m1">1<svg class="crown" viewBox="0 0 20 14"><path d="M1 13h18L17 3l-4.5 4L10 1 7.5 7 3 3z"/></svg></span><span class="av">M</span><span class="who"><b>Maya</b><span>Oura</span></span><span class="val up">+18%</span></div>
-              <div class="row you" data-final="1" data-start="1"><span class="medal m2">2</span><span class="av">B</span><span class="who"><b>You</b><span>Apple Watch</span></span><span class="val up">+12%</span></div>
-              <div class="row" data-final="2" data-start="0"><span class="medal m3">3</span><span class="av">D</span><span class="who"><b>Deshawn</b><span>WHOOP</span></span><span class="val up">+4%</span></div>
-              <div class="row" data-final="3" data-start="4"><span class="medal m4">4</span><span class="av">P</span><span class="who"><b>Priya</b><span>Garmin</span></span><span class="val down">&minus;1%</span></div>
-              <div class="row" data-final="4" data-start="2"><span class="medal m4">5</span><span class="av">S</span><span class="who"><b>Sam</b><span>Apple Watch</span></span><span class="val down">&minus;9%</span></div>
+              <div class="row" data-final="0" data-start="3"><span class="medal m1">1<svg class="crown" viewBox="0 0 20 14"><path d="M1 13h18L17 3l-4.5 4L10 1 7.5 7 3 3z"/></svg></span><span class="av">M</span><span class="who" data-who="Maya"><b>Maya</b><span>Oura</span></span><span class="val up">+18%</span></div>
+              <div class="row you" data-final="1" data-start="1"><span class="medal m2">2</span><span class="av">B</span><span class="who" data-who="You"><b>You</b><span>Apple Watch</span></span><span class="val up">+12%</span></div>
+              <div class="row" data-final="2" data-start="0"><span class="medal m3">3</span><span class="av">D</span><span class="who" data-who="Deshawn"><b>Deshawn</b><span>WHOOP</span></span><span class="val up">+4%</span></div>
+              <div class="row" data-final="3" data-start="4"><span class="medal m4">4</span><span class="av">P</span><span class="who" data-who="Priya"><b>Priya</b><span>Garmin</span></span><span class="val down">&minus;1%</span></div>
+              <div class="row" data-final="4" data-start="2"><span class="medal m4">5</span><span class="av">S</span><span class="who" data-who="Sam"><b>Sam</b><span>Apple Watch</span></span><span class="val down">&minus;9%</span></div>
             </div>
             <div class="tabbar"><span class="on">Home</span><span>Weekly</span><span>Groups</span><span>Profile</span></div>
           </div>
@@ -110,7 +130,7 @@
             <li><b>Your Split is the average.</b> It needs at least two of the three stats that morning.</li>
           </ul>
         </div>
-        <div class="fair-card" aria-label="Example: sleep plus 19 percent, HRV plus 24 percent, resting heart rate minus 4 percent, Split plus 13 percent">
+        <div class="fair-card" data-grow aria-label="Example: sleep plus 19 percent, HRV plus 24 percent, resting heart rate minus 4 percent, Split plus 13 percent">
           <div class="metric">
             <div class="top"><span>Sleep</span><span class="up num">+19%</span></div>
             <div class="bar"><i style="left:50%;width:38%"></i></div>
@@ -128,7 +148,7 @@
           </div>
           <div class="fair-total">
             <span>Split</span>
-            <span class="serif num">+13%</span>
+            <span class="serif num" data-count="13">+13%</span>
           </div>
         </div>
       </div>
@@ -188,26 +208,6 @@
       </nav>
     </div>
   </footer>
-  <script>
-  (function () {
-    var list = document.querySelector('[data-shuffle]');
-    if (!list) return;
-    var rows = Array.prototype.slice.call(list.children);
-    var step = 59;
-    function place(key) { rows.forEach(function (r) { r.style.top = (Number(r.dataset[key]) * step) + 'px'; }); }
-    list.classList.add('js');
-    place('final');
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { list.classList.add('sorted'); return; }
-    list.classList.add('still');
-    place('start');
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        list.classList.remove('still');
-        list.classList.add('landed');
-        setTimeout(function () { place('final'); list.classList.add('sorted'); }, 1100);
-      });
-    });
-  })();
-  </script>
+  <script src="/assets/site.js" defer></script>
 </body>
 </html>
