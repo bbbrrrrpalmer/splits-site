@@ -28,7 +28,7 @@
         <a class="hide-sm" href="#how">How it works</a>
         <a class="hide-sm" href="#devices">Devices</a>
         <a class="hide-sm" href="#faq">FAQ</a>
-        <a class="btn small" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
+        <a class="btn small" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Get an invite</a>
       </nav>
     </div>
   </header>
@@ -40,7 +40,7 @@
           <h1>Who recovered best?</h1>
           <p class="lede">One morning leaderboard for your friends and team. Sleep, HRV and resting heart rate, each scored against your own normal, so every watch and ring competes fairly.</p>
           <div class="ctas">
-            <a class="btn" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
+            <a class="btn" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Email for an invite</a>
             <a class="btn ghost" href="#how">How it works</a>
           </div>
           <p class="fine">Free during the beta. iPhone only for now.</p>
@@ -48,6 +48,7 @@
 
         <div class="phone" role="img" aria-label="The Splits home screen: your Split is plus 12 percent, 2nd of 5 in your group. Maya leads at plus 18 percent.">
           <div class="screen" aria-hidden="true">
+            <div class="statusbar"><span>7:04</span><span class="sb-icons"><i></i><i></i><i></i></span></div>
             <div class="date">Wednesday, December 23</div>
             <div class="group">Iron Circle</div>
             <div class="hero-row">
@@ -61,13 +62,14 @@
                 <div class="of">of 5</div>
               </div>
             </div>
-            <div class="rows">
-              <div class="row"><span class="medal m1">1<svg class="crown" viewBox="0 0 20 14"><path d="M1 13h18L17 3l-4.5 4L10 1 7.5 7 3 3z" fill="#8A6A2C"/></svg></span><span class="who"><b>Maya</b><span>Oura</span></span><span class="val up">+18%</span></div>
-              <div class="row you"><span class="medal m2">2</span><span class="who"><b>You</b><span>Apple Watch</span></span><span class="val up">+12%</span></div>
-              <div class="row"><span class="medal m3">3</span><span class="who"><b>Deshawn</b><span>WHOOP</span></span><span class="val up">+4%</span></div>
-              <div class="row"><span class="medal m4">4</span><span class="who"><b>Priya</b><span>Garmin</span></span><span class="val down">&minus;1%</span></div>
-              <div class="row"><span class="medal m4">5</span><span class="who"><b>Sam</b><span>Apple Watch</span></span><span class="val down">&minus;9%</span></div>
+            <div class="rows" data-shuffle>
+              <div class="row" data-final="0" data-start="3"><span class="medal m1">1<svg class="crown" viewBox="0 0 20 14"><path d="M1 13h18L17 3l-4.5 4L10 1 7.5 7 3 3z"/></svg></span><span class="av">M</span><span class="who"><b>Maya</b><span>Oura</span></span><span class="val up">+18%</span></div>
+              <div class="row you" data-final="1" data-start="1"><span class="medal m2">2</span><span class="av">B</span><span class="who"><b>You</b><span>Apple Watch</span></span><span class="val up">+12%</span></div>
+              <div class="row" data-final="2" data-start="0"><span class="medal m3">3</span><span class="av">D</span><span class="who"><b>Deshawn</b><span>WHOOP</span></span><span class="val up">+4%</span></div>
+              <div class="row" data-final="3" data-start="4"><span class="medal m4">4</span><span class="av">P</span><span class="who"><b>Priya</b><span>Garmin</span></span><span class="val down">&minus;1%</span></div>
+              <div class="row" data-final="4" data-start="2"><span class="medal m4">5</span><span class="av">S</span><span class="who"><b>Sam</b><span>Apple Watch</span></span><span class="val down">&minus;9%</span></div>
             </div>
+            <div class="tabbar"><span class="on">Home</span><span>Weekly</span><span>Groups</span><span>Profile</span></div>
           </div>
         </div>
       </div>
@@ -97,7 +99,7 @@
       </div>
     </section>
 
-    <section id="fair">
+    <section id="fair" class="onyx">
       <div class="wrap fair">
         <div>
           <h2>Fair across every device.</h2>
@@ -108,7 +110,7 @@
             <li><b>Your Split is the average.</b> It needs at least two of the three stats that morning.</li>
           </ul>
         </div>
-        <div class="fair-card" aria-label="Example: sleep plus 19 percent, HRV plus 24 percent, resting heart rate plus 11 percent, Split plus 18 percent">
+        <div class="fair-card" aria-label="Example: sleep plus 19 percent, HRV plus 24 percent, resting heart rate minus 4 percent, Split plus 13 percent">
           <div class="metric">
             <div class="top"><span>Sleep</span><span class="up num">+19%</span></div>
             <div class="bar"><i style="left:50%;width:38%"></i></div>
@@ -120,13 +122,13 @@
             <div class="bottom"><span>Today 62 ms</span><span>Normal 50 ms</span></div>
           </div>
           <div class="metric">
-            <div class="top"><span>Resting heart rate</span><span class="up num">+11%</span></div>
-            <div class="bar"><i style="left:50%;width:22%"></i></div>
-            <div class="bottom"><span>Today 48 bpm</span><span>Normal 54 bpm</span></div>
+            <div class="top"><span>Resting heart rate</span><span class="down num">&minus;4%</span></div>
+            <div class="bar"><i class="neg" style="left:42%;width:8%"></i></div>
+            <div class="bottom"><span>Today 56 bpm</span><span>Normal 54 bpm</span></div>
           </div>
           <div class="fair-total">
             <span>Split</span>
-            <span class="serif num">+18%</span>
+            <span class="serif num">+13%</span>
           </div>
         </div>
       </div>
@@ -136,28 +138,12 @@
       <div class="wrap">
         <h2>Whatever's on your wrist, or your finger.</h2>
         <p class="sub">Everyone in a group can use a different device. They all land on the same board.</p>
-        <div class="devices">
-          <div class="device">
-            <h3>Apple Watch</h3>
-            <p>Through Apple Health on your iPhone.</p>
-            <span class="status live">Available</span>
-          </div>
-          <div class="device">
-            <h3>Oura</h3>
-            <p>Any Oura Ring, through your Oura account.</p>
-            <span class="status live">Available</span>
-          </div>
-          <div class="device">
-            <h3>WHOOP</h3>
-            <p>Direct connection to your WHOOP account.</p>
-            <span class="status soon">Coming soon</span>
-          </div>
-          <div class="device">
-            <h3>Garmin</h3>
-            <p>Direct connection is on the way. Garmin sleep synced to Apple Health already counts.</p>
-            <span class="status soon">Coming soon</span>
-          </div>
-        </div>
+        <ul class="devices">
+          <li><span class="dname serif">Apple Watch</span><span class="ddesc">Through Apple Health on your iPhone</span><span class="status live">Available</span></li>
+          <li><span class="dname serif">Oura</span><span class="ddesc">Any Oura Ring, through your Oura account</span><span class="status live">Available</span></li>
+          <li><span class="dname serif">WHOOP</span><span class="ddesc">Direct connection to your WHOOP account</span><span class="status soon">Coming soon</span></li>
+          <li><span class="dname serif">Garmin</span><span class="ddesc">Garmin sleep synced to Apple Health already counts</span><span class="status soon">Coming soon</span></li>
+        </ul>
       </div>
     </section>
 
@@ -187,7 +173,7 @@
       <div class="wrap">
         <h2>Get on the board.</h2>
         <p>Splits is in beta. Email us and we'll send you an invite.</p>
-        <a class="btn" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Join the beta</a>
+        <a class="btn" href="mailto:hello@joinsplits.app?subject=Splits%20beta">Email for an invite</a>
       </div>
     </section>
   </main>
@@ -202,5 +188,26 @@
       </nav>
     </div>
   </footer>
+  <script>
+  (function () {
+    var list = document.querySelector('[data-shuffle]');
+    if (!list) return;
+    var rows = Array.prototype.slice.call(list.children);
+    var step = 59;
+    function place(key) { rows.forEach(function (r) { r.style.top = (Number(r.dataset[key]) * step) + 'px'; }); }
+    list.classList.add('js');
+    place('final');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { list.classList.add('sorted'); return; }
+    list.classList.add('still');
+    place('start');
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        list.classList.remove('still');
+        list.classList.add('landed');
+        setTimeout(function () { place('final'); list.classList.add('sorted'); }, 1100);
+      });
+    });
+  })();
+  </script>
 </body>
 </html>
