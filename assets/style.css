@@ -366,3 +366,10 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 a.dname { text-decoration: none; display: inline-flex; align-items: baseline; gap: 6px; }
 a.dname svg { width: 18px; height: 18px; opacity: 0.4; transition: opacity 0.2s ease, transform 0.2s ease; }
 a.dname:hover svg { opacity: 1; transform: translate(2px, -2px); }
+
+/* Header mark: center bar takes the demo's medal color */
+.brand .mark { width: 30px; height: 30px; border-radius: 8px; flex: none; }
+.brand .mark .c { transition: opacity 0.6s ease; opacity: 0; }
+.brand .mark .c0 { opacity: 1; }
+.brand[data-place="1"] .mark .c1, .brand[data-place="2"] .mark .c2, .brand[data-place="3"] .mark .c3 { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .brand .mark .c { transition: none; } }

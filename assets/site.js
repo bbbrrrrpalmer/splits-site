@@ -71,6 +71,8 @@
           capEl.textContent = (v >= 0 ? 'above' : 'below') + ' your normal';
           rankEl.textContent = ordinal(i + 1);
           rankEl.className = 'rank r' + Math.min(i + 1, 4);
+          var mk = document.querySelector('[data-mark]');
+          if (mk) mk.dataset.place = String(Math.min(i + 1, 4));
         }
       });
       dateEl.textContent = days[d];
