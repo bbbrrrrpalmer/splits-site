@@ -70,6 +70,7 @@
           meEl.textContent = fmt(v);
           capEl.textContent = (v >= 0 ? 'above' : 'below') + ' your normal';
           rankEl.textContent = ordinal(i + 1);
+          rankEl.className = 'rank r' + Math.min(i + 1, 4);
         }
       });
       dateEl.textContent = days[d];

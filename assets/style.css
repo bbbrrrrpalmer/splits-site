@@ -344,3 +344,25 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 .hero { background-image: linear-gradient(rgba(18,18,18,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(18,18,18,0.05) 1px, transparent 1px); background-size: 32px 32px; -webkit-mask-image: none; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--bg) 0%, transparent 30%, transparent 70%, var(--bg) 100%), linear-gradient(180deg, transparent 60%, var(--bg) 100%); pointer-events: none; }
 .hero .wrap { z-index: 1; }
+
+/* Metallic medals and rank words */
+.m1 { background: linear-gradient(145deg, #F2DC9B 0%, #C49A45 45%, #8A6A2C 70%, #E3C57E 100%); color: #FFFFFF; text-shadow: 0 1px 1px rgba(0,0,0,0.25); }
+.m2 { background: linear-gradient(145deg, #F1F2F4 0%, #A7ACB4 45%, #666B74 72%, #D3D6DB 100%); color: #FFFFFF; text-shadow: 0 1px 1px rgba(0,0,0,0.25); }
+.m3 { background: linear-gradient(145deg, #E9B98A 0%, #B07444 45%, #7A4A26 72%, #D39A6A 100%); color: #FFFFFF; text-shadow: 0 1px 1px rgba(0,0,0,0.25); }
+.row.you .m2 { background: linear-gradient(145deg, #F1F2F4 0%, #A7ACB4 45%, #666B74 72%, #D3D6DB 100%); color: #FFFFFF; }
+.screen .rank.r1, .screen .rank.r2, .screen .rank.r3 { -webkit-background-clip: text; background-clip: text; color: transparent; background-size: 200% 100%; animation: sheen 4s ease-in-out infinite; }
+.screen .rank.r1 { background-image: linear-gradient(110deg, #8A6A2C 0%, #C49A45 35%, #F6E2A6 50%, #C49A45 65%, #8A6A2C 100%); }
+.screen .rank.r2 { background-image: linear-gradient(110deg, #5E636B 0%, #9AA0A8 35%, #F1F2F4 50%, #9AA0A8 65%, #5E636B 100%); }
+.screen .rank.r3 { background-image: linear-gradient(110deg, #7A4A26 0%, #B07444 35%, #F0C79E 50%, #B07444 65%, #7A4A26 100%); }
+@keyframes sheen { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0% 0; } }
+@media (prefers-reduced-motion: reduce) { .screen .rank { animation: none !important; } }
+
+/* Stat icons */
+.mt { display: inline-flex; align-items: center; gap: 8px; }
+.mi { width: 18px; height: 18px; fill: currentColor; stroke: currentColor; opacity: 0.85; }
+.mi path[fill="none"] { fill: none; }
+
+/* Linked device names */
+a.dname { text-decoration: none; display: inline-flex; align-items: baseline; gap: 6px; }
+a.dname svg { width: 18px; height: 18px; opacity: 0.4; transition: opacity 0.2s ease, transform 0.2s ease; }
+a.dname:hover svg { opacity: 1; transform: translate(2px, -2px); }
