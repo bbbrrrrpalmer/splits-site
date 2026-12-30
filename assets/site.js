@@ -37,11 +37,11 @@
     var crown = list.querySelector('.crown');
     var days = ['Wednesday, December 23', 'Thursday, December 24', 'Friday, December 25', 'Saturday, December 26'];
     var values = {
-      Maya: [18, 6, 11, -2],
+      Cabe: [18, 6, 11, -2],
       You: [12, 15, 7, 9],
-      Deshawn: [4, 9, 14, 3],
-      Priya: [-1, -4, 2, 12],
-      Sam: [-9, 1, -6, 5]
+      Charlie: [4, 9, 14, 3],
+      Hatcher: [-1, -4, 2, 12],
+      Braxton: [-9, 1, -6, 5]
     };
     var ordinal = function (n) { return n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'); };
     var fmt = function (v) { return (v >= 0 ? '+' : '\u2212') + Math.abs(v) + '%'; };
