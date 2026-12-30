@@ -147,3 +147,32 @@
     }
   }
 })();
+
+// FAQ slide for browsers without interpolate-size (Safari): animate the answer's height.
+(function () {
+  if (window.CSS && CSS.supports && CSS.supports('interpolate-size', 'allow-keywords')) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ease = 'cubic-bezier(0.2, 0.8, 0.2, 1)';
+  document.querySelectorAll('details').forEach(function (d) {
+    var s = d.querySelector('summary');
+    var body = d.querySelector('summary ~ *');
+    if (!s || !body || !body.animate) return;
+    var anim = null;
+    s.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (anim) anim.cancel();
+      body.style.overflow = 'hidden';
+      if (!d.open) {
+        d.open = true;
+        var h = body.scrollHeight;
+        anim = body.animate([{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }], { duration: 350, easing: ease });
+      } else {
+        var h2 = body.scrollHeight;
+        anim = body.animate([{ height: h2 + 'px', opacity: 1 }, { height: '0px', opacity: 0 }], { duration: 300, easing: ease });
+        anim.onfinish = function () { d.open = false; };
+      }
+      var a = anim;
+      a.addEventListener('finish', function () { body.style.overflow = ''; if (anim === a) anim = null; });
+    });
+  });
+})();
